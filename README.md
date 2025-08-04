@@ -70,38 +70,50 @@ Développeur full stack passionné avec une expertise dans la création d'applic
 
 ## 🏆 Projets Récents
 
-### 🎯 Projet E-commerce Full Stack
+### 🎯 Panel Admin - Gestion de Franchise
 
-**Technologies :** React, Node.js, Stripe
+**Technologies :** React, Node.js, Express, MongoDB, JWT
 
-- Application e-commerce complète avec paiement sécurisé
-- Interface admin pour la gestion des produits
-- Système d'authentification JWT
+**Fonctionnalités principales :**
 
-### 📱 Application Mobile Cross-Platform
+- **Tableau de bord** : Vue globale des activités, statistiques mensuelles, alertes et notifications
+- **Gestion des dossiers clients** : Suivi complet des interventions, recherche par plaque d'immatriculation
+- **Prise de rendez-vous** : Calendrier professionnel intégré, gestion des disponibilités
+- **Gestion des utilisateurs** : Système de rôles et permissions, authentification sécurisée
+- **Gestion du stock** : Suivi des pièces détachées, alertes de seuils critiques
+- **Reporting avancé** : Tableaux de bord analytiques, export Excel/CSV
+- **Communication** : Notifications internes, historique des échanges clients
 
-**Technologies :** React Native, Firebase, Redux
+### 📱 Application Web & Mobile - Association
 
-- Application mobile pour la gestion de tâches
+**Technologies :** React Native, React, Node.js
+
+- Application cross-platform pour association
+- Interface utilisateur intuitive et responsive
+- Gestion des membres et événements
+- Système de notifications push
 - Synchronisation en temps réel
-- Notifications push
 
-### 🌐 API REST Microservices
+### 🤖 VeilleIA - Plateforme de Veille Automatisée
 
-**Technologies :** Node.js, Express, MongoDB, Docker
+**Technologies :** Node.js, OpenAI API, MongoDB, n8n, React
 
-- Architecture microservices scalable
-- Documentation Swagger complète
-- Tests automatisés avec Jest
+**Fonctionnalités intelligentes :**
+
+- **Scraping automatisé** : Workflows n8n pour collecte continue d'articles
+- **IA & Enrichissement** : Génération automatique de titres, résumés et catégorisation
+- **Stockage intelligent** : Base MongoDB optimisée pour recherche rapide
+- **Interface chatbot** : Consultation en langage naturel, recherche contextuelle
+- **Sécurité renforcée** : CSP, sanitisation, contrôle d'accès par profil
+- **Extensibilité** : Architecture modulaire pour nouveaux connecteurs
 
 ---
 
 ## 🎓 Formation & Certifications
 
-- **Master en Informatique** - Université de Paris
-- **Certification AWS Solutions Architect**
-- **Certification Google Cloud Professional**
-- **Formation React Advanced Patterns**
+- **Master en Informatique** - LiveCampus
+- **Licence Professionnel CRRW (Conception, Rédaction, Réalisation Web)** - EISINE
+- **BTS SIO (Services Informatique aux Organisations) Option SLAM**
 
 ---
 
@@ -118,8 +130,7 @@ Développeur full stack passionné avec une expertise dans la création d'applic
 ## 📈 Objectifs Professionnels
 
 - 🔭 **Actuellement** : Développement d'applications web modernes
-- 🌱 **En apprentissage** : Intelligence Artificielle, Machine Learning
-- 👯 **Collaboration** : Projets open source, hackathons
+- 🌱 **En apprentissage** : Intelligence Artificielle, Vibe Codding / Prompt
 - 💡 **Innovation** : Veille technologique, nouveaux frameworks
 
 ---
@@ -127,10 +138,10 @@ Développeur full stack passionné avec une expertise dans la création d'applic
 ## 📫 Contact
 
 <div align="center">
-  <a href="https://linkedin.com/in/sergen-yuksel">
+  <a href="https://www.linkedin.com/in/sergen-yuksel-1a7113203/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:sergen.yuksel@example.com">
+  <a href="mailto:yukselsergen1@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/SergenYUKSEL">
